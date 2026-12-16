@@ -2,7 +2,7 @@
 
 **Construir produtos digitais sólidos, do produto ao deploy.**
 
-Co-CTO na [Virla](https://virla.com.br), atuando em produto e desenvolvimento de um marketplace de cuidado domiciliar. Trabalho em toda a cadeia — arquitetura, backend, frontend e deploy — equilibrando velocidade de entrega com qualidade de manutenção. Fora do trabalho, desenvolvo projetos autorais, incluindo jogos e ferramentas web, como forma de explorar arquitetura e design de sistemas fora do contexto profissional.
+CTO na [Virla](https://virla.com.br), atuando em produto e desenvolvimento de um marketplace de cuidado domiciliar. Trabalho em toda a cadeia — arquitetura, backend, frontend e deploy — equilibrando velocidade de entrega com qualidade de manutenção. Fora do trabalho, desenvolvo projetos autorais, incluindo jogos e ferramentas web, como forma de explorar arquitetura e design de sistemas fora do contexto profissional.
 
 ---
 
@@ -47,7 +47,7 @@ Aplicação de desafios de programação para estudantes.
 
 ## Contato
 
-- LinkedIn: [www.linkedin.com/in/cicero-josé]
+- LinkedIn: [linkedin.com/in/cicero-josé](https://www.linkedin.com/in/cicero-jos%C3%A9)
 - Localização: Igarassu, PE
 
 > Bom software não é só código que funciona — é a arquitetura que ainda faz sentido depois que o time cresce.
