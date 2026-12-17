@@ -13,6 +13,11 @@ Marketplace que conecta famílias a cuidadores profissionais de saúde domicilia
 `React` · `Node.js` · `Prisma` · `Socket.IO` · `Firebase Auth`
 Arquitetura fullstack, chat em tempo real, sistema de pagamentos, deploy em produção.
 
+**[EduStock](https://edustock-dashboard.onrender.com)**
+Operação da alimentação escolar: conecta presença real, previsão de produção, consumo rastreável e baixa FEFO, com hierarquia Município/Secretaria → Escola e indicadores municipais.
+`Django` · `DRF` · `React` · `PostgreSQL` · `PWA`
+Dashboard municipal e apps operacionais (alunos e cozinha) com fila offline e reenvio idempotente.
+
 **Crônicas do Além**
 RPG de fantasia sombria para navegador, desenvolvido em JavaScript puro.
 `HTML` · `CSS` · `JavaScript`
